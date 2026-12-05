@@ -1,12 +1,12 @@
 {
-  "okf_version": "0.9.8",
+  "okf_version": "0.9.9",
   "bundle": {
     "name": "sakko",
     "title": "Sakko",
     "description": "",
     "url": "https://nisoku.org/S/docs",
     "generated_by": "@docmd/plugin-okf",
-    "generated_at": "2026-11-12T09:52:41.547Z",
+    "generated_at": "2026-12-05T19:25:16.921Z",
     "default_type": "concept"
   },
   "stats": {
