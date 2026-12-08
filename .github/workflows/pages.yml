@@ -15,7 +15,7 @@ jobs:
       - name: Use Node.js 20
         uses: actions/setup-node@v7
         with:
-          node-version: '20.20.2'
+          node-version: '26.14.0'
 
       # Build Docs site
       - name: Install Docs deps and build docs
