@@ -4,10 +4,10 @@ title: "API Reference"
 description: "Public Rust API for the sakko crate"
 source: "https://nisoku.org/S/docs/api-reference/"
 path: /api-reference/
-updated: 2026-12-06
+updated: 2026-12-08
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-06T06:42:58.831Z"
+  generated_at: "2026-12-08T07:27:21.755Z"
 ---
 ---
 title: "API Reference"

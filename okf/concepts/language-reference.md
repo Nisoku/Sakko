@@ -4,10 +4,10 @@ title: "Sakko Language Reference"
 description: "Complete syntax guide for the Sakko DSL"
 source: "https://nisoku.org/S/docs/language-reference/"
 path: /language-reference/
-updated: 2026-12-06
+updated: 2026-12-08
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-06T06:42:58.833Z"
+  generated_at: "2026-12-08T07:27:21.756Z"
 ---
 ---
 title: "Sakko Language Reference"

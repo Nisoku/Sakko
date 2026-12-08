@@ -4,10 +4,10 @@ title: "Sakko Documentation"
 description: "The modern DSL for describing UI trees"
 source: "https://nisoku.org/S/docs/"
 path: /
-updated: 2026-12-06
+updated: 2026-12-08
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-06T06:42:58.832Z"
+  generated_at: "2026-12-08T07:27:21.756Z"
 ---
 ---
 title: "Sakko Documentation"
