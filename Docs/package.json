@@ -12,6 +12,6 @@
   "keywords": [],
   "license": "Apache-2.0",
   "devDependencies": {
-    "@mgks/docmd": "^0.10.0"
+    "@mgks/docmd": "^1.0.0"
   }
 }
